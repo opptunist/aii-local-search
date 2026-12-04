@@ -1,0 +1,13 @@
+ddgs
+fastapi
+uvicorn[standard]
+trafilatura
+lxml[html_clean]
+httpx
+sympy
+gliner2[local]
+torch
+googlesearch-python
+beautifulsoup4
+requests
+edge-tts>=6.1
